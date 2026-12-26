@@ -1,11 +1,11 @@
-
+```html
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#11120f">
-<title>Join STRIDE® — After The Ordinary</title>
+<title>STRIDE® — Join the Movement</title>
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -13,540 +13,368 @@
 
 <style>
 :root {
-  --bg:#11120f;
-  --panel:#191a16;
-  --lime:#d8ff35;
-  --white:#f2f1e9;
-  --gray:#85867e;
-  --line:#34352e;
+  --bg: #11120f;
+  --panel: #191a16;
+  --lime: #d8ff35;
+  --white: #f5f5ef;
+  --muted: #92938a;
+  --line: rgba(255,255,255,.12);
 }
 
 * {
-  margin:0;
-  padding:0;
-  box-sizing:border-box;
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
 }
 
 body {
-  min-height:100vh;
-  background:var(--bg);
-  color:var(--white);
-  font-family:'DM Sans',sans-serif;
+  min-height: 100vh;
+  background: var(--bg);
+  color: var(--white);
+  font-family: 'DM Sans', sans-serif;
 }
 
-a {
-  color:inherit;
-  text-decoration:none;
-}
-
-button,input {
-  font:inherit;
-}
+a { color: inherit; text-decoration: none; }
 
 .page {
-  min-height:100vh;
-  display:grid;
-  grid-template-columns:1.05fr .95fr;
+  min-height: 100vh;
+  display: grid;
+  grid-template-columns: 1.05fr .95fr;
 }
-
-/* LEFT CAMPAIGN */
 
 .visual {
-  min-height:100vh;
-  position:relative;
-  overflow:hidden;
+  min-height: 100vh;
+  position: relative;
+  overflow: hidden;
+  padding: 35px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
   background:
-    linear-gradient(0deg,rgba(17,18,15,.95),rgba(17,18,15,.05) 75%),
-    url('https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=1400&q=90') center/cover;
+    radial-gradient(circle at 50% 45%, #42463a 0, #252720 36%, #11120f 75%);
 }
 
-.visual:after {
-  content:"";
-  position:absolute;
-  inset:0;
-  background:linear-gradient(90deg,transparent 70%,var(--bg));
-  pointer-events:none;
+.visual:before {
+  content: "S";
+  position: absolute;
+  font-family: 'Anton', sans-serif;
+  font-size: 650px;
+  color: rgba(216,255,53,.045);
+  left: 50%;
+  top: 48%;
+  transform: translate(-50%,-50%);
 }
 
-.visual-nav {
-  position:absolute;
-  top:35px;
-  left:7%;
-  z-index:2;
+.brand {
+  position: relative;
+  z-index: 2;
+  font-weight: 800;
+  letter-spacing: 3px;
+  font-size: 19px;
 }
 
-.logo {
-  font-family:'Anton',sans-serif;
-  font-size:30px;
-  letter-spacing:1px;
+.brand span { color: var(--lime); }
+
+.shoe {
+  position: absolute;
+  z-index: 1;
+  width: 115%;
+  max-width: 850px;
+  left: 50%;
+  top: 47%;
+  transform: translate(-50%,-50%) rotate(-12deg);
+  filter: drop-shadow(0 35px 35px rgba(0,0,0,.45));
+  animation: float 5s ease-in-out infinite;
 }
 
-.logo span {
-  color:var(--lime);
+@keyframes float {
+  0%,100% { transform: translate(-50%,-50%) rotate(-12deg); }
+  50% { transform: translate(-50%,-53%) rotate(-9deg); }
 }
 
-.visual-content {
-  position:absolute;
-  z-index:2;
-  left:8%;
-  bottom:9%;
-  max-width:550px;
+.visual-bottom {
+  position: relative;
+  z-index: 2;
 }
 
-.visual-label {
-  color:var(--lime);
-  font-size:10px;
-  font-weight:800;
-  letter-spacing:4px;
+.visual-bottom small {
+  color: var(--lime);
+  letter-spacing: 4px;
+  font-size: 10px;
+  font-weight: 800;
 }
 
-.visual-content h1 {
-  font-family:'Anton',sans-serif;
-  font-size:clamp(75px,10vw,145px);
-  line-height:.8;
-  font-weight:400;
-  margin:25px 0;
+.visual-bottom h1 {
+  font-family: 'Anton', sans-serif;
+  text-transform: uppercase;
+  font-size: clamp(55px, 8vw, 105px);
+  line-height: .95;
+  margin: 12px 0;
+  letter-spacing: -1px;
 }
 
-.visual-content h1 span {
-  color:var(--lime);
-  display:block;
+.visual-bottom p {
+  color: #b7b8ae;
+  font-size: 12px;
+  letter-spacing: 1px;
 }
-
-.visual-content p {
-  max-width:300px;
-  font-size:12px;
-  line-height:1.9;
-  color:#aaa;
-}
-
-/* RIGHT FORM */
 
 .form-side {
-  min-height:100vh;
-  padding:35px 9%;
-  display:flex;
-  flex-direction:column;
-  justify-content:center;
-  position:relative;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 45px 8%;
+  background: var(--bg);
 }
 
-.top-link {
-  position:absolute;
-  top:40px;
-  right:9%;
-  color:var(--gray);
-  font-size:10px;
-  letter-spacing:1px;
+.form-wrap {
+  width: 100%;
+  max-width: 430px;
+  animation: appear .7s ease both;
 }
 
-.top-link a {
-  color:var(--lime);
+@keyframes appear {
+  from { opacity: 0; transform: translateY(18px); }
+  to { opacity: 1; transform: translateY(0); }
 }
 
-.form-container {
-  width:100%;
-  max-width:420px;
-  margin:auto;
+.back {
+  display: inline-flex;
+  gap: 9px;
+  color: var(--muted);
+  font-size: 11px;
+  margin-bottom: 48px;
+  transition: color .25s;
 }
 
-.form-label {
-  color:var(--lime);
-  font-size:10px;
-  font-weight:800;
-  letter-spacing:4px;
+.back:hover { color: var(--lime); }
+
+.eyebrow {
+  color: var(--lime);
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 4px;
 }
 
-.form-container h2 {
-  font-family:'Anton',sans-serif;
-  font-weight:400;
-  font-size:clamp(48px,6vw,76px);
-  line-height:.95;
-  margin:18px 0 12px;
+.heading {
+  font-family: 'Anton', sans-serif;
+  font-size: 54px;
+  line-height: 1;
+  margin: 12px 0;
+  text-transform: uppercase;
 }
 
 .subtitle {
-  color:var(--gray);
-  font-size:12px;
-  line-height:1.8;
-  margin-bottom:35px;
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.8;
+  margin-bottom: 30px;
 }
 
 .tabs {
-  display:grid;
-  grid-template-columns:1fr 1fr;
-  border-bottom:1px solid var(--line);
-  margin-bottom:28px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  border-bottom: 1px solid var(--line);
+  margin-bottom: 28px;
 }
 
 .tab {
-  background:none;
-  border:0;
-  padding:15px 5px;
-  color:var(--gray);
-  font-size:10px;
-  font-weight:800;
-  letter-spacing:2px;
-  border-bottom:2px solid transparent;
-  cursor:pointer;
+  background: none;
+  border: none;
+  padding: 15px;
+  color: #77786f;
+  font-family: inherit;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  cursor: pointer;
+  border-bottom: 2px solid transparent;
+  transition: .25s;
 }
 
 .tab.active {
-  color:var(--lime);
-  border-bottom-color:var(--lime);
+  color: var(--lime);
+  border-color: var(--lime);
 }
 
-.field {
-  margin-bottom:18px;
-}
+.field { margin-bottom: 17px; }
 
 .field label {
-  display:block;
-  font-size:9px;
-  font-weight:800;
-  letter-spacing:2px;
-  color:#aaa;
-  margin-bottom:10px;
+  display: block;
+  color: #bfc0b7;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  margin-bottom: 9px;
 }
 
 .field input {
-  width:100%;
-  height:52px;
-  background:#191a16;
-  border:1px solid var(--line);
-  outline:none;
-  padding:0 16px;
-  color:white;
-  font-size:12px;
-  transition:.3s;
+  width: 100%;
+  height: 49px;
+  padding: 0 15px;
+  background: #191a16;
+  border: 1px solid var(--line);
+  border-radius: 3px;
+  color: white;
+  font-family: inherit;
+  font-size: 12px;
+  outline: none;
+  transition: .25s;
 }
 
 .field input:focus {
-  border-color:var(--lime);
-  box-shadow:0 0 0 2px rgba(216,255,53,.08);
+  border-color: var(--lime);
+  box-shadow: 0 0 0 3px rgba(216,255,53,.07);
 }
 
-.field input::placeholder {
-  color:#62635c;
+.field input::placeholder { color: #65665f; }
+
+.password-wrap { position: relative; }
+
+.password-wrap input { padding-right: 65px; }
+
+.toggle {
+  position: absolute;
+  right: 13px;
+  top: 50%;
+  transform: translateY(-50%);
+  background: none;
+  border: none;
+  color: var(--lime);
+  font-size: 9px;
+  font-weight: 800;
+  cursor: pointer;
 }
 
-.password-wrap {
-  position:relative;
+.submit {
+  width: 100%;
+  min-height: 51px;
+  border: none;
+  background: var(--lime);
+  color: #11120f;
+  font-family: inherit;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  cursor: pointer;
+  margin-top: 8px;
+  transition: .25s;
 }
 
-.password-wrap input {
-  padding-right:75px;
+.submit:hover {
+  background: white;
+  transform: translateY(-2px);
 }
 
-.toggle-password {
-  position:absolute;
-  right:14px;
-  top:50%;
-  transform:translateY(-50%);
-  border:0;
-  background:none;
-  color:var(--lime);
-  font-size:9px;
-  font-weight:800;
-  cursor:pointer;
-}
-
-.submit-btn {
-  width:100%;
-  height:54px;
-  border:0;
-  background:var(--lime);
-  color:#111;
-  font-size:10px;
-  font-weight:900;
-  letter-spacing:2px;
-  cursor:pointer;
-  margin-top:8px;
-  transition:.3s;
-}
-
-.submit-btn:hover {
-  background:white;
-  transform:translateY(-3px);
-}
-
-.submit-btn:disabled {
-  opacity:.6;
-  cursor:wait;
-  transform:none;
+.submit:disabled {
+  opacity: .6;
+  cursor: wait;
+  transform: none;
 }
 
 .divider {
-  display:flex;
-  align-items:center;
-  gap:15px;
-  margin:25px 0;
-  color:var(--gray);
-  font-size:9px;
-  letter-spacing:2px;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  color: #77786f;
+  font-size: 9px;
+  letter-spacing: 2px;
+  margin: 25px 0;
 }
 
-.divider:before,
-.divider:after {
-  content:"";
-  height:1px;
-  flex:1;
-  background:var(--line);
+.divider:before, .divider:after {
+  content: "";
+  flex: 1;
+  height: 1px;
+  background: var(--line);
 }
 
-.google-btn {
-  width:100%;
-  height:52px;
-  display:flex;
-  align-items:center;
-  justify-content:center;
-  gap:12px;
-  background:transparent;
-  border:1px solid var(--line);
-  color:var(--white);
-  font-size:10px;
-  font-weight:800;
-  letter-spacing:1px;
-  cursor:pointer;
-  transition:.3s;
+.google {
+  width: 100%;
+  height: 49px;
+  border: 1px solid var(--line);
+  background: transparent;
+  color: white;
+  font-family: inherit;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  cursor: pointer;
+  transition: .25s;
 }
 
-.google-btn:hover {
-  border-color:var(--lime);
-}
-
-.google-btn svg {
-  width:17px;
-  height:17px;
+.google:hover {
+  border-color: var(--lime);
+  color: var(--lime);
 }
 
 .message {
-  display:none;
-  padding:13px;
-  margin:16px 0;
-  font-size:11px;
-  line-height:1.6;
+  display: none;
+  padding: 12px;
+  margin-bottom: 17px;
+  border: 1px solid rgba(216,255,53,.3);
+  background: rgba(216,255,53,.06);
+  color: var(--lime);
+  font-size: 11px;
+  line-height: 1.6;
 }
 
-.message.error {
-  display:block;
-  background:#321c1c;
-  color:#ffaaa0;
-}
-
-.message.success {
-  display:block;
-  background:#202b13;
-  color:var(--lime);
-}
+.message.show { display: block; }
 
 .terms {
-  color:#777;
-  font-size:10px;
-  line-height:1.8;
-  margin-top:25px;
-  text-align:center;
+  color: #77786f;
+  font-size: 10px;
+  line-height: 1.8;
+  text-align: center;
+  margin-top: 25px;
 }
 
-.terms a {
-  color:var(--lime);
-}
+.terms a { color: var(--lime); }
 
-.footer-note {
-  text-align:center;
-  color:#666;
-  font-size:9px;
-  letter-spacing:2px;
-  margin-top:35px;
+.footer {
+  border-top: 1px solid var(--line);
+  margin-top: 35px;
+  padding-top: 20px;
+  color: #77786f;
+  font-size: 9px;
+  letter-spacing: 2px;
+  text-align: center;
 }
-
-/* MOBILE */
 
 @media(max-width:850px) {
-  .page {
-    grid-template-columns:1fr;
-  }
-
+  .page { grid-template-columns: 1fr; }
   .visual {
-    min-height:390px;
+    min-height: 310px;
+    padding: 25px;
   }
-
-  .visual:after {
-    background:linear-gradient(0deg,var(--bg),transparent 75%);
+  .shoe {
+    width: 75%;
+    max-width: 480px;
+    left: 65%;
+    top: 53%;
   }
-
-  .visual-content {
-    bottom:35px;
-  }
-
-  .visual-content h1 {
-    font-size:75px;
-  }
-
-  .form-side {
-    min-height:700px;
-    padding:100px 7% 55px;
-  }
-
-  .top-link {
-    top:30px;
-    right:7%;
-  }
+  .visual-bottom h1 { font-size: 60px; }
+  .form-side { min-height: auto; padding: 45px 25px; }
+  .back { margin-bottom: 35px; }
 }
 
-@media(max-width:480px) {
-  .visual {
-    min-height:320px;
-  }
-
-  .visual-content h1 {
-    font-size:60px;
-  }
-
-  .form-side {
-    padding-left:7%;
-    padding-right:7%;
-  }
+@media(max-width:430px) {
+  .visual { min-height: 260px; }
+  .visual-bottom h1 { font-size: 48px; }
+  .heading { font-size: 46px; }
 }
 </style>
 </head>
 
 <body>
-
-<div class="page">
-
-  <!-- CAMPAIGN IMAGE -->
+<main class="page">
 
   <section class="visual">
-    <div class="visual-nav">
-      <a href="index.html" class="logo">STRIDE<span>®</span></a>
-    </div>
+    <a href="https://sites.google.com/view/kianmarksas/home" class="brand">
+      STRIDE<span>®</span>
+    </a>
 
-    <div class="visual-content">
-      <div class="visual-label">INDEPENDENT FOOTWEAR CULTURE</div>
-      <h1>
-        AFTER THE
-        <span>ORDINARY.</span>
-      </h1>
-      <p>
-        A different direction. A different perspective.
-        Step into the world of STRIDE.
-      </p>
-    </div>
-  </section>
-
-  <!-- AUTHENTICATION -->
-
-  <main class="form-side">
-
-    <div class="top-link">
-      ALREADY A MEMBER?
-      <a href="#" id="topSignIn">SIGN IN ↗</a>
-    </div>
-
-    <div class="form-container">
-
-      <div class="form-label">WELCOME TO STRIDE / 001</div>
-
-      <h2 id="formTitle">CREATE<br>YOUR ACCOUNT.</h2>
-
-      <p class="subtitle" id="formSubtitle">
-        Join the movement. Discover a new direction.
-      </p>
-
-      <div class="tabs">
-        <button class="tab active" id="signupTab" type="button">SIGN UP</button>
-        <button class="tab" id="signinTab" type="button">SIGN IN</button>
-      </div>
-
-      <form id="authForm">
-
-        <div class="field" id="nameField">
-          <label for="fullName">FULL NAME</label>
-          <input
-            type="text"
-            id="fullName"
-            placeholder="Your full name"
-            autocomplete="name"
-          >
-        </div>
-
-        <div class="field">
-          <label for="email">EMAIL ADDRESS</label>
-          <input
-            type="email"
-            id="email"
-            placeholder="name@example.com"
-            autocomplete="email"
-            required
-          >
-        </div>
-
-        <div class="field">
-          <label for="password">PASSWORD</label>
-          <div class="password-wrap">
-            <input
-              type="password"
-              id="password"
-              placeholder="Enter your password"
-              autocomplete="new-password"
-              minlength="6"
-              required
-            >
-            <button class="toggle-password" type="button" data-target="password">SHOW</button>
-          </div>
-        </div>
-
-        <div class="field" id="confirmField">
-          <label for="confirmPassword">CONFIRM PASSWORD</label>
-          <div class="password-wrap">
-            <input
-              type="password"
-              id="confirmPassword"
-              placeholder="Confirm your password"
-              autocomplete="new-password"
-              minlength="6"
-            >
-            <button class="toggle-password" type="button" data-target="confirmPassword">SHOW</button>
-          </div>
-        </div>
-
-        <div class="message" id="message" role="status" aria-live="polite"></div>
-
-        <button class="submit-btn" id="submitBtn" type="submit">
-          CREATE ACCOUNT ↗
-        </button>
-
-      </form>
-
-      <div class="divider">OR CONTINUE WITH</div>
-
-      <button class="google-btn" id="googleBtn" type="button">
-        <svg viewBox="0 0 48 48" aria-hidden="true">
-          <path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/>
-          <path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.74 7.18l7.65 5.93c4.47-4.13 7.13-10.2 7.13-17.58z"/>
-          <path fill="#FBBC05" d="M10.53 28.59A14.4 14.4 0 0 1 9.75 24c0-1.59.27-3.13.76-4.59l-7.98-6.19A23.9 23.9 0 0 0 0 24c0 3.87.93 7.52 2.56 10.78l7.97-6.19z"/>
-          <path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.9-5.87l-7.65-5.93c-2.12 1.45-4.83 2.3-8.25 2.3-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/>
-        </svg>
-        CONTINUE WITH GOOGLE
-      </button>
-
-      <p class="terms">
-        By continuing, you agree to our
-        <a href="#">Terms of Service</a> and
-        <a href="#">Privacy Policy</a>.
-      </p>
-
-      <div class="footer-note">
-        STRIDE® — AFTER THE ORDINARY.
-      </div>
-
-    </div>
-  </main>
-
-</div>
-
-<script type="module" src="auth.js"></script>
-
-</body>
-</html>
+    <img
+      class="shoe"
+      src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=120
